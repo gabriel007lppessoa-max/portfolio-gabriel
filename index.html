@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<!-- Documento HTML5 – Portfólio pessoal (Currículo Online) -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- Necessário para o site ficar responsivo em celulares e tablets -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio pessoal e currículo online de Gabriel Lourenço Pessoa da Silva.">
+  <title>Gabriel Lourenço Pessoa da Silva | Portfólio</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- ================= MENU FIXO (visível em toda a página) ================= -->
+  <header class="topo">
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#sobre" class="logo">Gabriel Pessoa</a>
+
+      <!-- Botão "hambúrguer": só aparece em telas pequenas (controlado via CSS/JS) -->
+      <button id="btn-menu" class="btn-menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+      <ul id="lista-menu" class="lista-menu">
+        <li><a href="#sobre" class="link-menu">Sobre mim</a></li>
+        <li><a href="#formacao" class="link-menu">Formação</a></li>
+        <li><a href="#portfolio" class="link-menu">Portfólio</a></li>
+        <li><a href="#contato" class="link-menu">Contato</a></li>
+        <!-- Botão de alternância entre tema claro e escuro -->
+        <li><button id="btn-tema" class="btn-tema" aria-label="Alternar tema claro/escuro">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ======================= SEÇÃO 1: SOBRE MIM ======================= -->
+    <section id="sobre" class="secao">
+      <div class="container sobre-grid">
+        <!-- Troque "foto.jpg" por uma foto sua (coloque o arquivo na pasta imagens/) -->
+        <img class="foto" src="imagens/foto.jpg" alt="Foto de Gabriel Lourenço Pessoa da Silva"
+             onerror="this.style.display='none'">
+        <div>
+          <p class="saudacao">Olá, eu sou</p>
+          <h1>Gabriel Lourenço Pessoa da Silva</h1>
+          <p class="cargo">Estudante de Ciência de Dados</p>
+          <p>
+            Tenho 26 anos, moro em Bebedouro – SP e estudo Ciência de Dados na UNINTER.
+            Gosto de viajar, de passar tempo com a família e de acompanhar as novidades em tecnologia
+            em dados. Meu objetivo é crescer profissionalmente na área de dados, aprendendo na prática e evoluindo a cada projeto.
+          </p>
+
+          <h2 class="subtitulo">Informações pessoais</h2>
+          <ul class="info">
+            <li><strong>Cidade:</strong> Bebedouro – SP</li>
+            <li><strong>Idade:</strong> 26 anos</li>
+            <li><strong>Área de interesse:</strong> Ciência de Dados</li>
+          </ul>
+
+          <h2 class="subtitulo">Hobbies</h2>
+          <ul class="tags">
+            <li>Viajar</li>
+            <li>Família</li>
+            <li>Tecnologia em dados</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= SEÇÃO 2: FORMAÇÃO ======================= -->
+    <section id="formacao" class="secao secao-alt">
+      <div class="container">
+        <h2 class="titulo-secao">Formação</h2>
+
+        <h3 class="subtitulo">Formação educacional</h3>
+        <!-- Linha do tempo: um <article> por formação -->
+        <div class="linha-tempo">
+          <article class="item">
+            <span class="periodo">Em andamento</span>
+            <h4>Ciência de Dados</h4>
+            <p>Centro Universitário Internacional UNINTER</p>
+          </article>
+        </div>
+
+        <h3 class="subtitulo">Idiomas</h3>
+        <!-- O atributo data-nivel (0 a 100) é lido pelo JavaScript para preencher a barra -->
+        <div class="idioma"><span>Português — Nativo</span><div class="barra"><div class="preenche" data-nivel="100"></div></div></div>
+      </div>
+    </section>
+
+    <!-- ======================= SEÇÃO 3: PORTFÓLIO ======================= -->
+    <section id="portfolio" class="secao">
+      <div class="container">
+        <h2 class="titulo-secao">Portfólio</h2>
+        <p class="intro">Trabalhos e projetos que já realizei. Clique para ver cada um.</p>
+
+        <div class="grade-projetos">
+          <!-- Substitua título, descrição e link (href) pelos seus trabalhos reais -->
+          <article class="projeto">
+            <h3>Atividade Extensionista UNINTER</h3>
+            <p>Repositório do meu trabalho da Atividade Extensionista da UNINTER, com o código e o histórico de commits.</p>
+            <a href="https://github.com/gabriel007lppessoa-max/Atividade-Extensionista-UNINTER" target="_blank" rel="noopener">Ver projeto ↗</a>
+          </article>
+          <article class="projeto">
+            <h3>Meu GitHub</h3>
+            <p>Perfil com os meus repositórios e o histórico de commits dos projetos que desenvolvo.</p>
+            <a href="https://github.com/gabriel007lppessoa-max" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+          </article>
+          <article class="projeto">
+            <h3>Meu LinkedIn</h3>
+            <p>Perfil profissional com a minha trajetória e contatos na área de dados.</p>
+            <a href="https://www.linkedin.com/in/gabriel-louren%C3%A7o-1551a8323" target="_blank" rel="noopener">Ver no LinkedIn ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= SEÇÃO 4: CONTATO ======================= -->
+    <section id="contato" class="secao secao-alt">
+      <div class="container contato-grid">
+        <div>
+          <h2 class="titulo-secao">Contato</h2>
+          <p>Quer conversar? Envie uma mensagem pelo formulário.</p>
+          <ul class="info">
+            <li><strong>E-mail:</strong> <a href="mailto:gabriel007lppessoa@gmail.com">gabriel007lppessoa@gmail.com</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/gabriel007lppessoa-max" target="_blank" rel="noopener">github.com/gabriel007lppessoa-max</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/gabriel-louren%C3%A7o-1551a8323" target="_blank" rel="noopener">linkedin.com/in/gabriel-lourenço-1551a8323</a></li>
+          </ul>
+        </div>
+
+        <!-- novalidate desativa a validação padrão do navegador: quem valida é o nosso JavaScript -->
+        <form id="form-contato" class="formulario" novalidate>
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+            <small class="erro" id="erro-nome"></small>
+          </div>
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="usuario@dominio.com">
+            <small class="erro" id="erro-email"></small>
+          </div>
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem"></textarea>
+            <small class="erro" id="erro-mensagem"></small>
+          </div>
+          <button type="submit" class="btn-enviar">Enviar mensagem</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>© <span id="ano"></span> Gabriel Lourenço Pessoa da Silva — Atividade Prática de Fundamentos da Programação Web</p>
+  </footer>
+
+  <!-- Caixa modal de confirmação (aparece após o "envio" do formulário) -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" hidden>
+    <div class="modal-caixa">
+      <h3 id="modal-titulo">✅ Mensagem enviada com sucesso!</h3>
+      <p>Obrigado pelo contato. Retornarei em breve.</p>
+      <button id="fechar-modal" class="btn-enviar">Fechar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
